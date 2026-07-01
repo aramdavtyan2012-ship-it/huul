@@ -1,0 +1,8 @@
+
+function  sayt (){
+goto(0,0)
+width(700)
+color('red')
+forward(100)
+}
+sayt()
